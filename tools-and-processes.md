@@ -14,6 +14,7 @@
 * Download and use it on Mobile (iOS/Android)
 * Set it up in Chrome Browser - using the plug-in
 * https://chrome.google.com/webstore/detail/whatschrome/bgkodfmeijboinjdegggmkbkjfiagaan
+
 ## Team Viewer
 * Download it on the laptop and use it for screen sharing
 * http://www.teamviewer.com/en/index.aspx 
