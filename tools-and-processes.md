@@ -22,7 +22,7 @@ http://www.teamviewer.com/en/index.aspx
 
 # Reporting Issues 
 * Use github issues to file and report issues - https://github.com/ddesai/amapp/issues
-* attach/include the device logs while reporting issues
+* attach/include the device logs when possible
 
 # How to get the device logs
 ## Android SDK
