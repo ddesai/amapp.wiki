@@ -29,4 +29,11 @@ http://www.teamviewer.com/en/index.aspx
 ## How to get the device logs
 ### Android SDK
 * If you dont have Android dev env, get the SDK from here - http://developer.android.com/sdk/index.html#Other
+* http://developer.android.com/tools/help/adb.html#Enabling
 * use adb tool to get the device logs
+* Sample steps are here: https://gist.github.com/ddesai/66ccf9a62147e2d59043
+* This Youtube video shows the process -- https://www.youtube.com/watch?v=wv1x24CZrvY
+
+### Using Android adb-fastboot
+* https://code.google.com/p/adb-fastboot-install/
+* Once you download and install, you should get the adb tools and then you could follow the same steps as mentioned above in the "Android SDK" section to get the logs. 
