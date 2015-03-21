@@ -2,6 +2,7 @@
 ## Code Version control and reviews 
 * Use github for version control 
 * Download and use SourceTree for git management - https://www.atlassian.com/software/sourcetree/overview
+* Some more git references - https://github.com/ddesai/amapp/wiki/references#git-references
 
 ## Dev tools
 ### Eclipse
