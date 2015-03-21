@@ -9,7 +9,7 @@
 * Whatsapp
 
 # Reporting Issues 
-* Use github issues to file and report issues
+* Use github issues to file and report issues - https://github.com/ddesai/amapp/issues
 * attach/include the device logs while reporting issues
 
 # How to get the device logs
