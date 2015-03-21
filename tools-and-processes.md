@@ -3,8 +3,10 @@
 * Download and use SourceTree for git management - https://www.atlassian.com/software/sourcetree/overview
 
 # Dev tools
-## Eclipse - http://developer.android.com/sdk/installing/installing-adt.html
-## Android Studio - http://developer.android.com/sdk/index.html
+## Eclipse
+* http://developer.android.com/sdk/installing/installing-adt.html
+## Android Studio
+* http://developer.android.com/sdk/index.html
 * moving our dev infra from Eclipse to Android Studio soon
 
 # Communication
