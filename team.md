@@ -4,4 +4,4 @@ Lets use this page to list important contacts/contributors with their roles and 
 * Akash -
 * Shanu - 
 * Ankit - Android Dev - 
-* Darshan - Android Dev - https://www.linkedin.com/in/darshanbdesai 
+* Darshan - Android/iOS Dev - https://www.linkedin.com/in/darshanbdesai 
