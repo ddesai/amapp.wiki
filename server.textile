@@ -5,8 +5,8 @@
 * http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
 
 ##Get Image Last updated Date 
-* god01L Status 
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L
+* god01L Status for india
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
 
 
 ***
