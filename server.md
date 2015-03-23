@@ -69,3 +69,22 @@ COMING SOON!
 * http://www.anoopam.org/thakorjitoday/surat/images/god02.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god03.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god04.jpg
+
+## Calendar
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_01.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_02.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_03.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_04.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_05.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_06.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_07.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_08.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_09.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_10.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_11.jpg 
+* http://www.anoopam.org/downloads/calendar/2015/m/2015_12.jpg 
+
+## Todays Quote
+* http://www.anoopam.org/calendar-daily/images-m/1.jpg
+* http://www.anoopam.org/calendar-daily/images-m/2.jpg
+* ............................................../31.jpg
