@@ -2,7 +2,12 @@
 
 ##GCM Registration 
 
-http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
+* http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
+
+##Get Image Last updated Date Time
+
+* http://anoopam.org/eCommunity/thakorji.php?action=mogri1&status=true
+
 ***
 
 # Image Pointers
