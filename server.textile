@@ -2,49 +2,7 @@
 
 ##GCM Registration 
 
-
-if($action=='registration')
-{
-	if($gcm){
-	mysql_query("insert into tbl_gcm (mobile,gcm) values ('$m','$gcm')");
-	echo "DONE";
-	}
-}
-
-
-##Broadcast GCM Messages
-
- $apiKey = "******************************************";
-
-$R=mysql_query("select * from tbl_gcm");
-while($r=mysql_fetch_assoc($R))
-{
-		$re[]=$r['gcm'];
-}
-    $registrationIDs = $re;
-    $message = "Jai Swaminarayan AM web Team";
-    $url = 'https://android.googleapis.com/gcm/send';
-
-    $fields = array(
-        'registration_ids' => $registrationIDs,
-        'data' => array( "msg" => $message,"title"=>"Anoopam Mission" ),
-    );
-    $headers = array(
-        'Authorization: key=' . $apiKey,
-        'Content-Type: application/json'
-    );
-    $ch = curl_init();
-
-     curl_setopt( $ch, CURLOPT_URL, $url);
-    curl_setopt( $ch, CURLOPT_POST, true);
-    curl_setopt( $ch, CURLOPT_HTTPHEADER, $headers);
-    curl_setopt( $ch, CURLOPT_RETURNTRANSFER, true);
-    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
-    curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode( $fields));
-    $result = curl_exec($ch);
-    curl_close($ch);
-    echo $result;
-
+http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
 ***
 
 # Image Pointers
