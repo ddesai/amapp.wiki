@@ -1,6 +1,6 @@
 # Server Endpoints
 
-# GCM Registration 
+## GCM Registration 
 
 `if($action=='registration')`
 `{`
@@ -10,7 +10,7 @@
 	`}`
 `}`
 
-# Broadcast GCM Messages
+## Broadcast GCM Messages
 
  $apiKey = "******************************************";
 
