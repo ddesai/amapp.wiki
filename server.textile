@@ -7,6 +7,16 @@
 ##Get Image Last updated Date 
 * god01L Status for india
 ** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
+* god01L Status for kharghar
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=kharghar
+* god01L Status for surat
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=surat
+* god01L Status for uk
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=uk
+* god01L Status for usa
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=usa
+
+
 
 
 ***
