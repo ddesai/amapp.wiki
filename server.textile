@@ -1,7 +1,9 @@
 # Server Endpoints
 ## GCM Registration 
 * http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
+
 ## Get Image Last updated Date 
+
 ### Mogri
 * http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
 ### kharghar
