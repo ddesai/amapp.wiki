@@ -1,33 +1,27 @@
 # Server Endpoints
-
-##GCM Registration 
+## GCM Registration 
 * http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
+## Get Image Last updated Date 
+### Mogri
+* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
+### kharghar
+* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=kharghar
+### surat
+* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=surat
+### uk
+* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=uk
+### usa
+* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=usa
 
-##Get Image Last updated Date 
-## god01L Status for india
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
-* god01L Status for kharghar
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=kharghar
-* god01L Status for surat
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=surat
-* god01L Status for uk
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=uk
-* god01L Status for usa
-** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=usa
-
-##Todays Quote
-
-* Todays Quote for 1st Date
-** http://anoopam.org/eCommunity/todays_quote.php?action=1
-* Todays Quote for 2nd Date
-** http://anoopam.org/eCommunity/todays_quote.php?action=2
-* Todays Quote for 3rd Date
-** http://anoopam.org/eCommunity/todays_quote.php?action=3
-* Todays Quote for 31st Date
-** http://anoopam.org/eCommunity/todays_quote.php?action=31
-
-
-
+## Todays Quote
+* **Todays Quote for 1st Date**
+* http://anoopam.org/eCommunity/todays_quote.php?action=1
+* **2nd Date**
+* http://anoopam.org/eCommunity/todays_quote.php?action=2
+* **3rd Date**
+* http://anoopam.org/eCommunity/todays_quote.php?action=3
+* **31st Date**
+* http://anoopam.org/eCommunity/todays_quote.php?action=31
 
 ***
 
