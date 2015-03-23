@@ -4,12 +4,9 @@
 
 * http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
 
-##Get Image Last updated Date Time
-
-* god01L Status
-** http://anoopam.org/eCommunity/thakorji.php?action=mogri1&status=true
-* god01 Status
-** http://anoopam.org/eCommunity/thakorji.php?action=mogri2&status=true
+##Get Image Last updated Date 
+* god01L Status 
+** http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L
 
 
 ***
