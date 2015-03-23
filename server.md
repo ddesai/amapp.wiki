@@ -1,6 +1,15 @@
 # Server Endpoints
 
-COMING SOON!
+# GCM Registration 
+
+`if($action=='registration')`
+`{`
+	`if($gcm){`
+	`mysql_query("insert into tbl_gcm (mobile,gcm) values ('$m','$gcm')");`
+	`echo "DONE";`
+	`}`
+`}`
+
 
 ***
 
