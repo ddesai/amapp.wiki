@@ -1,5 +1,9 @@
 # Server Endpoints
 
+COMING SOON!
+
+***
+
 # Image Pointers
 ## Mogri
 ### Large Images
@@ -20,6 +24,7 @@
 * http://www.anoopam.org/thakorjitoday/uk/images/god02L.jpg
 * http://www.anoopam.org/thakorjitoday/uk/images/god03L.jpg
 * http://www.anoopam.org/thakorjitoday/uk/images/god04L.jpg
+
 ### Thumbnails
 * http://www.anoopam.org/thakorjitoday/uk/images/god01.jpg
 * http://www.anoopam.org/thakorjitoday/uk/images/god02.jpg
@@ -32,6 +37,7 @@
 * http://www.anoopam.org/thakorjitoday/usa/images/god02L.jpg
 * http://www.anoopam.org/thakorjitoday/usa/images/god03L.jpg
 * http://www.anoopam.org/thakorjitoday/usa/images/god04L.jpg
+
 ### Thumbnails
 * http://www.anoopam.org/thakorjitoday/usa/images/god01.jpg
 * http://www.anoopam.org/thakorjitoday/usa/images/god02.jpg
@@ -44,6 +50,7 @@
 * http://www.anoopam.org/thakorjitoday/kharghar/images/god02L.jpg
 * http://www.anoopam.org/thakorjitoday/kharghar/images/god03L.jpg
 * http://www.anoopam.org/thakorjitoday/kharghar/images/god04L.jpg
+
 ### Thumbnails
 * http://www.anoopam.org/thakorjitoday/kharghar/images/god01.jpg
 * http://www.anoopam.org/thakorjitoday/kharghar/images/god02.jpg
@@ -56,6 +63,7 @@
 * http://www.anoopam.org/thakorjitoday/surat/images/god02L.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god03L.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god04L.jpg
+
 ### Thumbnails
 * http://www.anoopam.org/thakorjitoday/surat/images/god01.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god02.jpg
