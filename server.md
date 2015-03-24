@@ -1,30 +1,20 @@
 # Server Endpoints
-
-## GCM Registration 
-* http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI NUMBER]&gcm=[GCM Registration ID]
+## GCM Registration
+* http://anoopam.org/eCommunity/gcm.php?action=registration&m=[IMEI_NUMBER]&gcm=[GCM_REG_ID]
 
 ## Get Image Last updated Date 
+* **Mogri** -- http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
+* **kharghar** -- http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=kharghar
+* **surat** -- http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=surat
+* **uk** -- http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=uk
+* **usa** -- http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=usa
 
-### Mogri
-* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=india
-### kharghar
-* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=kharghar
-### surat
-* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=surat
-### uk
-* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=uk
-### usa
-* http://anoopam.org/eCommunity/thakorji.php?action=status&image=god01L&location=usa
-
-## Todays Quote
-* **Todays Quote for 1st Date**
-* http://anoopam.org/eCommunity/todays_quote.php?action=1
-* **2nd Date**
-* http://anoopam.org/eCommunity/todays_quote.php?action=2
-* **3rd Date**
-* http://anoopam.org/eCommunity/todays_quote.php?action=3
-* **31st Date**
-* http://anoopam.org/eCommunity/todays_quote.php?action=31
+## Todays Quote for Date:
+* **1st** -- http://anoopam.org/eCommunity/todays_quote.php?action=1
+* **2nd** -- http://anoopam.org/eCommunity/todays_quote.php?action=2
+* **3rd** -- http://anoopam.org/eCommunity/todays_quote.php?action=3
+* ..............
+* **31st** -- http://anoopam.org/eCommunity/todays_quote.php?action=31
 
 ***
 
@@ -94,6 +84,8 @@
 * http://www.anoopam.org/thakorjitoday/surat/images/god03.jpg
 * http://www.anoopam.org/thakorjitoday/surat/images/god04.jpg
 
+***
+
 ## Calendar
 * http://www.anoopam.org/downloads/calendar/2015/m/2015_01.jpg 
 * http://www.anoopam.org/downloads/calendar/2015/m/2015_02.jpg 
@@ -108,7 +100,10 @@
 * http://www.anoopam.org/downloads/calendar/2015/m/2015_11.jpg 
 * http://www.anoopam.org/downloads/calendar/2015/m/2015_12.jpg 
 
+***
+
 ## Todays Quote
 * http://www.anoopam.org/calendar-daily/images-m/1.jpg
 * http://www.anoopam.org/calendar-daily/images-m/2.jpg
-* ............................................../31.jpg
+* .......
+* http://www.anoopam.org/calendar-daily/images-m/31.jpg
