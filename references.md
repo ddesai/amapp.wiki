@@ -7,3 +7,7 @@
 * **How To Use GIT and SourceTree - For Beginners** -- https://youtu.be/1lBdlh3AGSc
 * **GitHub - Step by Step For Beginners using SourceTree GUI"** -- https://youtu.be/Yq32Ifx0bXw
 * **Github video tutorial** - https://www.youtube.com/playlist?list=PLfdtiltiRHWFEbt9V04NrbmksLV4Pdf3j
+
+# UED docs
+* **Wireframe designing** -- http://developer.android.com/training/design-navigation/index.html
+* **mockups** -- https://moqups.com/
